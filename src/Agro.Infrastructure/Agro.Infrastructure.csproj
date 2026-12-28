@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Agro.Application/Agro.Application.csproj" />
+  </ItemGroup>
+</Project>

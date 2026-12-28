@@ -17,3 +17,10 @@ Es el proyecto piloto de la fábrica de software [ForgeMind](https://github.com/
 ## Stack
 
 API en ASP.NET Core con .NET 10, EF Core con SQLite y web en React con Vite y TypeScript (PLAN-004, D01 y D02).
+
+## Desarrollo
+
+- .NET 10: `dotnet test Agro.slnx -m:1`
+- Web (Node 22.12 o posterior, en `web/`): `npm ci`, `npm run build` y `npm test`
+
+La CI de GitHub Actions (`.github/workflows/ci.yml`) corre las dos suites en cada PR a `main`.
